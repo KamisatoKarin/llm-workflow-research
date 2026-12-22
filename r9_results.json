@@ -1,0 +1,25 @@
+{
+  "tests": 8,
+  "failures": 0,
+  "cases": 6,
+  "bytes": {
+    "A": 67993,
+    "B": 19513,
+    "C": 20107,
+    "D": 19975
+  },
+  "reduction_percent": {
+    "A": 0.0,
+    "B": 71.3,
+    "C": 70.43,
+    "D": 70.62
+  },
+  "llm_runs": 0,
+  "quality": null,
+  "limitations": [
+    "C raw retrieval is a reference contract, not a connected tool",
+    "D skill is a fixed instruction",
+    "memory history remains in raw input; no persistent store implemented",
+    "synthetic cases, no independent model calls"
+  ]
+}
