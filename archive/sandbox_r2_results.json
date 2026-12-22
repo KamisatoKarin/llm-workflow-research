@@ -1,0 +1,52 @@
+{
+  "R2.2": {
+    "naive": {
+      "baseline_bytes": 76311,
+      "output_bytes": 619,
+      "reduction_pct": 99.19,
+      "causes_retained": 0,
+      "total_causes": 30
+    },
+    "block_filter": {
+      "baseline_bytes": 76311,
+      "output_bytes": 8611,
+      "reduction_pct": 88.72,
+      "causes_retained": 30,
+      "total_causes": 30
+    }
+  },
+  "R2.3": {
+    "baseline_bytes": 107969,
+    "output_bytes": 119,
+    "reduction_pct": 99.89,
+    "direct_symbols_retained": 3,
+    "direct_symbols_expected": 3,
+    "dynamic_dispatch_tested": false
+  },
+  "R3.1": {
+    "baseline_bytes": 51324,
+    "output_bytes": 3517,
+    "reduction_pct": 93.15,
+    "selected_skill_body_exact": true,
+    "routing": "oracle category 7"
+  },
+  "R2.5": {
+    "baseline_bytes": 4990,
+    "output_bytes": 560,
+    "reduction_pct": 88.78,
+    "latest_states_retained": 10,
+    "expected": 10,
+    "history_preserved": false
+  },
+  "R3.2": {
+    "correct": 26,
+    "total": 26,
+    "method": "exact regex, not model routing"
+  },
+  "R4_model": {
+    "broadcast_bytes": 47000,
+    "scoped_bytes": 24000,
+    "reduction_pct": 48.94,
+    "assumption": "only lead reads shared context; two workers receive 500 byte summaries; quality untested"
+  }
+}
