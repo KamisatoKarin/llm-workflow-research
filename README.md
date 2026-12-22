@@ -25,6 +25,12 @@ Use Python 3 with no third-party dependencies. In a disposable directory, run `p
 Static analysis is deliberately narrow; conservative fallback is not completeness proof. R8's heartbeat prefix filter is overly broad; R9 introduces exact matching and regression tests. No real-world LLM A/B test, production deployment or new benchmark has been run as part of this packaging.
 
 ## Contributions and provenance
-I defined the research goals, resource constraints and go/no-go criteria and reviewed reported results. AI assistants generated most of the prototype code, tests and experimental outputs. Historical reported results were reviewed; no new experiments were executed for this publication. The four included files are transcribed from the saved project artifacts; historical results are preserved. R1–R7 and R10 are not included in this selected evidence bundle.
+I defined the research goals, resource constraints and go/no-go criteria and reviewed reported results. AI assistants generated most of the prototype code, tests and experimental outputs. Historical reported results were reviewed; no new experiments were executed for this publication. The four included files are transcribed from the saved project artifacts; historical results are preserved. The initial bundle focused on R8–R9; the archive section below adds selected earlier stages.
 
 No open-source license has been assigned.
+
+## Earlier synthetic experiment archive (R2/R3)
+- [`archive/sandbox_r2.py`](archive/sandbox_r2.py) and [saved results](archive/sandbox_r2_results.json): synthetic log incidents, direct symbols, oracle skill routing and communication byte accounting. Block filtering retained 30/30 synthetic causes; the naive ERROR-only filter retained none.
+- [`archive/sandbox_r3.py`](archive/sandbox_r3.py) and [saved results](archive/sandbox_r3_results.json): synthetic mixed logs, static dependency retrieval and explicitly labeled state compaction. Structured filtering retained 60/60 synthetic causes; dynamic dispatch fell back to full context.
+
+These earlier artifacts are preserved verbatim, including their historical hardcoded `/mnt/data/` result paths. Treat them as read-only archives; do not execute unchanged outside their original disposable environment. No model calls, dependencies or reruns were made during release. R6's standalone fixed-fixture regression experiment is documented with original source and saved results in [AI model evaluation](https://github.com/KamisatoKarin/ai-model-evaluation). R1, R4–R5 standalone scripts, R7 and R10 remain outside this bundle.
