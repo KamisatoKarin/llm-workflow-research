@@ -1,0 +1,52 @@
+{
+  "logs": {
+    "naive": {
+      "baseline": 60759,
+      "optimized": 475,
+      "reduction": 99.22,
+      "causes": 0,
+      "total": 60
+    },
+    "structured": {
+      "baseline": 60759,
+      "optimized": 5859,
+      "reduction": 90.36,
+      "causes": 60,
+      "total": 60
+    }
+  },
+  "retrieval": {
+    "f0": {
+      "baseline": 35524,
+      "optimized": 3521,
+      "reduction": 90.09,
+      "recall": 1.0,
+      "fallback": false
+    },
+    "dispatch": {
+      "baseline": 35524,
+      "optimized": 35524,
+      "reduction": 0.0,
+      "recall": 1.0,
+      "fallback": true
+    }
+  },
+  "compression": {
+    "baseline": 29004,
+    "optimized": 4954,
+    "reduction": 82.92,
+    "facts_retained": 160,
+    "facts_total": 160,
+    "limitation": "explicit labels; unlabeled constraints not covered"
+  },
+  "combined": {
+    "baseline": 125289,
+    "optimized": 14336,
+    "reduction": 88.56
+  },
+  "combined_dynamic": {
+    "baseline": 125289,
+    "optimized": 46339,
+    "reduction": 63.01
+  }
+}
