@@ -1,0 +1,44 @@
+{
+  "tests": 10,
+  "failures": 0,
+  "rows": [
+    {
+      "kind": "log",
+      "target": null,
+      "baseline": 16963,
+      "optimized": 73,
+      "fallback": false
+    },
+    {
+      "kind": "code",
+      "target": "target",
+      "baseline": 6248,
+      "optimized": 68,
+      "fallback": false
+    },
+    {
+      "kind": "memory",
+      "target": null,
+      "baseline": 4090,
+      "optimized": 210,
+      "fallback": false
+    },
+    {
+      "kind": "skills",
+      "target": "skill3",
+      "baseline": 35350,
+      "optimized": 1681,
+      "fallback": false
+    },
+    {
+      "kind": "code",
+      "target": "dynamic",
+      "baseline": 6291,
+      "optimized": 6291,
+      "fallback": true
+    }
+  ],
+  "baseline": 68942,
+  "optimized": 8323,
+  "reduction": 87.9275332888515
+}
